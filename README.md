@@ -8,14 +8,14 @@ Entry for the [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanph
 
 ## The entry
 
-> Boil the brick, shock it under cold water till it squeaks, then plunge it into the steaming broth: the noodles turn springy and slick, chewy as fresh ramen, never soggy.
+> Boil the brick, shock it under cold water until it squeaks, then plunge it into the fragrant broth with a pinch of salt: the noodles turn springy, chewy as ramen, never soggy.
 
-- Characters: **169** (verified with Python, limit 1–180)
+- Characters: **175** (verified with Python, limit 1–180)
 - Pure ASCII, one sentence, no trailing newline in the output file.
 
 ## Why this upgrade
 
-Ramen shops shock cooked noodles in cold water to stop the cooking and firm the bite — the technique is called *shime*. A home cook can do it tonight with the tap. It attacks the packet noodle's biggest weakness, soggy texture, and it is the freshest move in the field: the upgrade is the cold tap, not another topping. The sentence carries the trick in sound ("squeaks"), texture ("springy", "slick", "chewy") and heat ("steaming"), and lands on "never soggy".
+Ramen shops shock cooked noodles in cold water to stop the cooking and firm the bite — the technique is called *shime*. A home cook can do it tonight with the tap. It attacks the packet noodle's biggest weakness, soggy texture, and it is the freshest move in the field: the upgrade is the cold tap, not another topping. The sentence carries the trick in sound ("squeaks"), aroma ("fragrant"), texture ("springy", "chewy") and taste ("a pinch of salt"), and lands on "never soggy".
 
 Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); this one scored 24/25 and was iterated twice before settling.
 
