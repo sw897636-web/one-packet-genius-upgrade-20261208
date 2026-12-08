@@ -8,16 +8,16 @@ Entry for the [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanph
 
 ## The entry
 
-> Boil the brick, shock it under cold water until it squeaks, then plunge it into the fragrant broth with a pinch of salt: the noodles turn springy, chewy as ramen, never soggy.
+> Toast the brick in a dry pan as it sizzles, boil, shock it cold until it squeaks and plunge it into the fragrant broth with a pinch of salt: springy, chewy as ramen, never soggy.
 
-- Characters: **175** (verified with Python, limit 1–180)
+- Characters: **178** (verified with Python, limit 1–180)
 - Pure ASCII, one sentence, no trailing newline in the output file.
 
 ## Why this upgrade
 
-Ramen shops shock cooked noodles in cold water to stop the cooking and firm the bite — the technique is called *shime*. A home cook can do it tonight with the tap. It attacks the packet noodle's biggest weakness, soggy texture, and it is the freshest move in the field: the upgrade is the cold tap, not another topping. The sentence carries the trick in sound ("squeaks"), aroma ("fragrant"), texture ("springy", "chewy") and taste ("a pinch of salt"), and lands on "never soggy".
+Two texture moves, in order: toast the dry brick in a pan first, so the ridges blister and smell scorched, then boil and shock it cold — the ramen-shop *shime* that stops the cooking and firms the bite. A home cook can do both tonight with one pan and the tap. The upgrade is a two-step technique, not another topping. The sentence carries it in sound ("sizzles", "squeaks"), aroma ("fragrant"), texture ("springy", "chewy") and taste ("a pinch of salt"), and lands on "never soggy".
 
-Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); this one scored 24/25 and was iterated twice before settling.
+Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); the line was revised twice against Quick reviews (21/25, then 23/25) and compressed to fit the 180-character gate.
 
 ## How it works
 
