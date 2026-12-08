@@ -8,16 +8,16 @@ Entry for the [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanph
 
 ## The entry
 
-> Toast the dry brick in a bare pan till it crackles, boil, shock it in ice water till it squeaks, then plunge it steaming into the broth: springy, chewy, never soggy.
+> Toast the dry brick in a bare pan till it crackles, boil, shock it in ice water till it squeaks, then plunge it into steaming broth: nutty, springy, never soggy.
 
-- Characters: **165** (verified with Python, limit 1–180)
+- Characters: **161** (verified with Python, limit 1–180)
 - Pure ASCII, one sentence, no trailing newline in the output file.
 
 ## Why this upgrade
 
-Three moves, in order: toast the dry brick in a bare pan till it crackles, boil, then shock it in ice water — the ramen-shop *shime* that stops the cooking and firms the bite — and plunge it steaming into the broth. A home cook can do it tonight with one pan and ice. The upgrade is a technique, not another topping. The sentence carries it in sound ("crackles", "squeaks"), heat ("steaming") and texture ("springy", "chewy"), and lands on "never soggy".
+Three moves, in order: toast the dry brick in a bare pan till it crackles, boil, then shock it in ice water — the ramen-shop *shime* that stops the cooking and firms the bite — and plunge it into steaming broth. A home cook can do it tonight with one pan and ice. The upgrade is a technique, not another topping. The sentence carries it in sound ("crackles", "squeaks"), taste ("nutty", the toast echoing back at the end) and texture ("springy"), and lands on "never soggy".
 
-Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); the line was revised three times against Quick reviews (21/25, then 23/25, then 24/25).
+Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); the line was revised four times against Quick reviews (21/25, then 23/25, then 24/25, then 24/25).
 
 ## How it works
 
