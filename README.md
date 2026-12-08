@@ -8,16 +8,16 @@ Entry for the [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanph
 
 ## The entry
 
-> Toast the brick in a dry pan as it sizzles, boil, shock it cold until it squeaks and plunge it into the fragrant broth with a pinch of salt: springy, chewy as ramen, never soggy.
+> Toast the dry brick in a bare pan till it crackles, boil, shock it in ice water till it squeaks, then plunge it steaming into the broth: springy, chewy, never soggy.
 
-- Characters: **178** (verified with Python, limit 1–180)
+- Characters: **165** (verified with Python, limit 1–180)
 - Pure ASCII, one sentence, no trailing newline in the output file.
 
 ## Why this upgrade
 
-Two texture moves, in order: toast the dry brick in a pan first, so the ridges blister and smell scorched, then boil and shock it cold — the ramen-shop *shime* that stops the cooking and firms the bite. A home cook can do both tonight with one pan and the tap. The upgrade is a two-step technique, not another topping. The sentence carries it in sound ("sizzles", "squeaks"), aroma ("fragrant"), texture ("springy", "chewy") and taste ("a pinch of salt"), and lands on "never soggy".
+Three moves, in order: toast the dry brick in a bare pan till it crackles, boil, then shock it in ice water — the ramen-shop *shime* that stops the cooking and firms the bite — and plunge it steaming into the broth. A home cook can do it tonight with one pan and ice. The upgrade is a technique, not another topping. The sentence carries it in sound ("crackles", "squeaks"), heat ("steaming") and texture ("springy", "chewy"), and lands on "never soggy".
 
-Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); the line was revised twice against Quick reviews (21/25, then 23/25) and compressed to fit the 180-character gate.
+Seven candidates were scored against the judge's five criteria in [`candidates.md`](candidates.md); the line was revised three times against Quick reviews (21/25, then 23/25, then 24/25).
 
 ## How it works
 
